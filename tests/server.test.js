@@ -1,3 +1,4 @@
+
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const app = require("../server");
@@ -22,5 +23,5 @@ test("GET / should return Hello from Express!", async (t) => {
   const response = await fetch(`http://localhost:${address.port}/`);
 
   assert.equal(response.status, 200);
-  assert.equal(await response.text(), "Hello from GitHub Actions!");
+  assert.equal(await response.text(), "Hello from Express!");
 });
